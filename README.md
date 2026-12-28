@@ -1,2 +1,1 @@
-# Velocity-Desktop
-# Velocity-Desktop
+# Velocity
