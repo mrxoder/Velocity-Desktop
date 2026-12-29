@@ -39,7 +39,9 @@ For the best results, add your own strategy in the **Strategy** tab, include it 
 
 Velocity is an analysis tool, not financial advice. AI proposals can be wrong, and trading carries a risk of loss. You are responsible for your own trading decisions.
 
-# Linux Installation Guide
+
+
+## Linux Installation Guide
 
 Follow these steps to install **Velocity** on your Linux system.
 
