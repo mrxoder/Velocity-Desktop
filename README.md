@@ -1,4 +1,33 @@
-# Velocity – Linux Installation Guide
+# Velocity
+Velocity is an AI-powered trading analysis assistant. It analyzes market data from Deriv, applies your strategy, and proposes trade entries.
+
+### Features
+- **AI analysis:** get proposed entries based on Deriv price data.
+- **Your own strategy:** write it in the Strategy tab and include it in your chat session.
+- **Deriv account connection:** let the AI see all your positions and propose entries with them in view.
+
+### Supported AI Providers
+- HnuPhoton
+- Anthropic
+- OpenAI
+- DeepSeek
+
+### Connect Your Deriv Account
+1. Create an API token and App ID from your Deriv developer account.
+2. Add them in Velocity.
+3. The AI can now see your positions and propose entries.
+
+A **Deriv demo account is recommended**, especially while testing a new strategy.
+
+### Using a Strategy
+
+For the best results, add your own strategy in the **Strategy** tab, include it in your chat session, and then ask the AI to analyze the market. The AI will follow your strategy when proposing entries. If you don't provide one, it uses its own, so adding yours is recommended.
+
+### Disclaimer
+
+Velocity is an analysis tool, not financial advice. AI proposals can be wrong, and trading carries a risk of loss. You are responsible for your own trading decisions.
+
+# Linux Installation Guide
 
 Follow these steps to install **Velocity** on your Linux system.
 
